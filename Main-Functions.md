@@ -1,5 +1,4 @@
-## **Image Analysis**
-The main functions in this topic:
+## **Image Analysis:**
   - Object Detection and Recognition - In Progress
   - Image Classification             - Pending
   - Image Segmentation               - Pending
@@ -11,4 +10,7 @@ The main functions in this topic:
   - Anomaly Detection                - Pending
   - 3D Image Analysis                - Pending
   - Image Captioning                 - Pending
-  - Action or Gesture Recognition    - Pending   
+  - Action or Gesture Recognition    - Pending  
+## **Object Detection**  
+## **Object Recognition**  
+## **Motion Detection**  
