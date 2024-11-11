@@ -1,4 +1,4 @@
-## **Image Analysis:**
+## **Image Analysis**
   - Object Detection and Recognition - In Progress
   - Image Classification             - Pending
   - Image Segmentation               - Pending
