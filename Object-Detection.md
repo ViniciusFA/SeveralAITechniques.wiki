@@ -1,3 +1,0 @@
-## **Object Detection**  
-The main functions in this topic:
-### In Progress ...
